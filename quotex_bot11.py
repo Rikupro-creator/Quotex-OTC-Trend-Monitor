@@ -8,14 +8,14 @@ from telegram import Bot
 
 # Quotex Configuration
 client = Quotex(
-    email="mosesriku@gmail.com",
-    password="qH#T9Q#v!5C8,ts",
+    email="",
+    password="",
     lang="en",
 )
 
 # Telegram Configuration
-TELEGRAM_TOKEN = "8366276214:AAEb21DZAOLsztzQgrFodrO99pE59SRSNAw"
-CHAT_ID = "5737643535"
+TELEGRAM_TOKEN = ""
+CHAT_ID = ""
 
 # Trend Configuration
 LOOKBACK_CANDLES = 3  # Check last N candles for trend
